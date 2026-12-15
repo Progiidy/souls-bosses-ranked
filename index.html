@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11110f">
+    <meta name="description" content="A souls-like field ledger of ranked boss encounters.">
+    <title>The Ashen Ledger — Boss Index</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <div class="page-frame">
+      <header class="site-header">
+        <a class="brand" href="#" aria-label="The Ashen Ledger home">
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <span>THE ASHEN LEDGER</span>
+        </a>
+        <span class="header-note">A record of trials endured</span>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="page-title">
+          <p class="eyebrow">A souls-like boss index</p>
+          <h1 id="page-title">The path is paved<br>with <em>fallen gods.</em></h1>
+          <p class="hero-games" aria-label="Elden Ring / Sekiro / Dark Souls 3">
+            <span class="hero-game" data-game="elden-ring">Elden Ring</span>
+            <span class="hero-game-separator" aria-hidden="true">/</span>
+            <span class="hero-game" data-game="sekiro">Sekiro</span>
+            <span class="hero-game-separator" aria-hidden="true">/</span>
+            <span class="hero-game" data-game="dark-souls-3">Dark Souls 3</span>
+          </p>
+          <div class="hero-rule" aria-hidden="true"><span></span></div>
+          <p class="sync-state" id="load-status" role="status" aria-live="polite">Summoning the ledger…</p>
+        </section>
+
+        <section class="top-section" aria-labelledby="top-title">
+          <div class="section-heading">
+            <div>
+              <h2 id="top-title">The top ten</h2>
+            </div>
+            <span class="section-index" aria-hidden="true">I — X</span>
+          </div>
+          <div class="top-grid" id="top-ten-list" aria-live="polite"></div>
+        </section>
+
+        <section class="index-section" aria-labelledby="index-title">
+          <div class="section-heading">
+            <div>
+              <h2 id="index-title">Bosses by category</h2>
+            </div>
+            <span class="entry-count" id="entry-count">— encounters</span>
+          </div>
+
+          <div class="category-list" id="boss-list"></div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>May the flame guide your way.</span>
+        <span>THE ASHEN LEDGER</span>
+      </footer>
+    </div>
+  </body>
+</html>
