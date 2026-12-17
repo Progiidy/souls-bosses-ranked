@@ -152,6 +152,10 @@ h1 em {
   color: #a4bed4;
 }
 
+.hero-game[data-game="lies-of-p"] {
+  color: #71aed3;
+}
+
 .hero-game-separator {
   color: var(--faint);
   font-size: 11px;
